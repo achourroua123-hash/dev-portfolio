@@ -1011,16 +1011,79 @@
       l.classList.toggle('active', l.getAttribute('href') === '#'+cur);
     });
   });
+// Projects data
+const projects = [
+  {
+    t: "CardioGuard - Heart Disease Prediction System",
+    d: "Full-stack web application for predicting heart disease risk using a Machine Learning model. Includes user authentication, password recovery by email, a validated medical questionnaire, and a responsive Bootstrap interface. Technologies: Python, Flask, scikit-learn, pandas, SQLite.",
+    c1: "#3a1010",
+    c2: "#1e0808",
+    link: "https://github.com/achourroua123-hash/heart-disease-prediction-flask#aper%C3%A7u-du-projet",
+    img: "images/cardioguard-signup.png"
+  },
 
-  // projects data
-  const projects = [
-    {t:"CardioGuard - Heart Disease Prediction System", d:"Full-stack Flask web app that predicts heart disease risk using a Machine Learning model (Random Forest, ~87% accuracy). Includes user authentication (signup/login/forgot password with email), a validated medical questionnaire form, and a responsive Bootstrap interface. Technologies: Python, Flask, scikit-learn, pandas, SQLite.", c1:"#3a1010", c2:"#1e0808", link:"https://github.com/achourroua123-hash/heart-disease-prediction-flask#aper%C3%A7u-du-projet", img:"images/cardioguard-signup.png"},
-    {t:"CineDream - AI Movie Recommendation Platform", d:"An intelligent full-stack movie platform developed with Next.js, Node.js, MongoDB, and Flask. Includes movie management, user authentication, search features, and an AI recommendation system based on Machine Learning algorithms to suggest personalized movies.", c1:"#102040", c2:"#081020", link:"https://github.com/achourroua123-hash/cinedream", img:"images/interface du site cinema.png"},
-    {t:"Filmothèque", d:"Full-stack movie library management app: add, edit, delete and search films by title, with categories and descriptions. Technologies: Angular/JS frontend, backend API, MySQL/MongoDB.", c1:"#1a1030", c2:"#0d0818", link:"https://github.com/achourroua123-hash/filmotheque", img:"images/filmotheque.jpg"},
-    {t:"Office HR Management", d:"Full-stack HR/employee management app — Angular frontend + Laravel backend. Auth, dashboard, and full employee CRUD. Technologies: Angular 16, Laravel 10, MySQL, Laravel Sanctum.", c1:"#123a2e", c2:"#081e18", link:"https://github.com/achourroua123-hash/myprojets", img:"images/office-hr-dashboard.png"},
-    {t:"Full-Stack E-Commerce App", d:"E-commerce web application with product catalog, categories, shopping cart, and checkout flow. Technologies: Spring Boot, Angular, MySQL.", c1:"#123a2e", c2:"#081e18", link:"https://github.com/achourroua123-hash/full-stack-ecommerce", img:"images/luv2shop-ecommerce.png"},
-    {t:"Travel Mobile App", d:"Mobile travel application with user authentication and role-based access (User / Admin). Includes account creation, login, and role management.", c1:"#123047", c2:"#081824", link:"https://github.com/achourroua123-hash/projet_mobil_travel", img:"images/travel-mobile-app.png"}
-  ];
+  {
+    t: "FansBook - Influencer Collaboration Platform",
+    d: "Mobile application that connects entrepreneurs with influencers. Entrepreneurs can find suitable influencers for their business, while influencers can discover new collaboration opportunities. Technologies: Ionic 6, Angular, Firebase.",
+    c1: "#123a2e",
+    c2: "#081e18",
+    link: "https://github.com/achourroua123-hash/FansBook",
+    img: "images/fansbookAPP.png"
+  },
+
+  {
+    t: "CineDream - AI Movie Recommendation Platform",
+    d: "Intelligent full-stack movie platform with movie management, user authentication, search, and personalized movie recommendations using Machine Learning algorithms. Technologies: Next.js, Node.js, MongoDB, Flask, and Machine Learning.",
+    c1: "#102040",
+    c2: "#081020",
+    link: "https://github.com/achourroua123-hash/cinedream",
+    img: "images/interface du site cinema.png"
+  },
+
+  {
+    t: "Filmothèque - Movie Management System",
+    d: "Full-stack movie library application for managing films and categories. Users can add, edit, delete, and search movies by title, with detailed descriptions and categories. Technologies: Angular, JavaScript, REST API, MySQL, and MongoDB.",
+    c1: "#1a1030",
+    c2: "#0d0818",
+    link: "https://github.com/achourroua123-hash/filmotheque",
+    img: "images/filmotheque.jpg"
+  },
+
+  {
+    t: "Office HR Management",
+    d: "Full-stack human resources management application for managing employees and company data. Includes authentication, dashboard, and complete employee CRUD operations. Technologies: Angular 16, Laravel 10, MySQL, and Laravel Sanctum.",
+    c1: "#123a2e",
+    c2: "#081e18",
+    link: "https://github.com/achourroua123-hash/myprojets",
+    img: "images/office-hr-dashboard.png"
+  },
+
+  {
+  t: "TravelHub – Travel Booking Platform",
+  d: "Travel booking web application for hotels, flights, tours and car rentals, with a rule-based smart travel assistant. Technologies: PHP, MySQL, JavaScript, jQuery, and Bootstrap.",
+  c1: "#123047",
+  c2: "#081824",
+  link: "https://github.com/achourroua123-hash/TravelHub",
+  img: "images/travelhub.png"
+},
+{
+  t: "Vehicle Recognition & Price Prediction",
+  d: "AI web application that identifies a vehicle's brand and model from an image and estimates its price. Technologies: Python, MobileNetV2, Random Forest, Flask, and React.js.",
+  c1: "#2d1b47",
+  c2: "#140c22",
+  link: "https://github.com/achourroua123-hash/Classification-Vehicules",
+  img: "images/vehicle-classification.jpg"
+},
+
+  {
+    t: "Travel Mobile Application",
+    d: "Mobile travel application with user authentication and role-based access control. Includes account creation, login, user management, and separate User and Admin roles.",
+    c1: "#123047",
+    c2: "#081824",
+    link: "https://github.com/achourroua123-hash/projet_mobil_travel",
+    img: "images/travel-mobile-app.png"
+  }
+];
   
   const grid = document.getElementById('projects-grid');
   projects.forEach(p=>{
