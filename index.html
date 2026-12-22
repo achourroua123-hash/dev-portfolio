@@ -653,6 +653,17 @@
   <h2 class="title reveal">My Technical Skills</h2>
   <div class="subtitle">Languages, frameworks, and tools I use to build and ship projects.</div>
   <div class="skills-grid" id="skills-grid">
+        <!-- AI & Data Science -->
+    <div class="skill"><div class="sic">🤖</div><b>Machine Learning</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">🧠</div><b>Deep Learning</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">👁️</div><b>Computer Vision</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">📊</div><b>Data Analysis</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">🧹</div><b>Data Cleaning</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic"><i class="devicon-tensorflow-original colored"></i></div><b>TensorFlow</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic"><i class="devicon-scikitlearn-plain colored"></i></div><b>Scikit-learn</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">🕸️</div><b>CNN</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">🔁</div><b>Transfer Learning</b><span>AI & Data</span></div>
+    <div class="skill"><div class="sic">📈</div><b>Model Evaluation</b><span>AI & Data</span></div>
     <div class="skill"><div class="sic"><i class="devicon-python-plain colored"></i></div><b>Python</b><span>Language</span></div>
     <div class="skill"><div class="sic"><i class="devicon-php-plain colored"></i></div><b>PHP</b><span>Language</span></div>
     <div class="skill"><div class="sic"><i class="devicon-javascript-plain colored"></i></div><b>JavaScript</b><span>Language</span></div>
@@ -1015,11 +1026,18 @@
 const projects = [
  {
   t: "TravelHub – Travel Booking Platform",
-  d: "Travel booking web application for hotels, flights, tours and car rentals, with a rule-based smart travel assistant. Technologies: PHP, MySQL, JavaScript, jQuery, and Bootstrap.",
-  c1: "#123047",
-  c2: "#081824",
-  link: "https://github.com/achourroua123-hash/TravelHub",
+  d: "Travel booking web application...",
+  demo: "https://travelhub-6m23.onrender.com",
+  github: "https://github.com/achourroua123-hash/TravelHub",
   img: "images/travelhub.png"
+},
+{
+  t: "Medical Blockchain DApp",
+  d: "Distributed clinic blockchain prototype for medical exams and billing with role-based encryption, PoW, digital signatures, and tamper-detection demos. Technologies: Blockchain, PoW, Cryptography, Web.",
+  c1: "#0f2942",
+  c2: "#081420",
+  link: "https://achourroua123-hash.github.io/clinque-dapp/",
+  img: "images/clinique-dapp.png"
 },
 {
   t: "Vehicle Recognition & Price Prediction",
@@ -1045,6 +1063,17 @@ const projects = [
     c2: "#081e18",
     link: "https://github.com/achourroua123-hash/FansBook",
     img: "images/fansbookAPP.png"
+  },
+  
+  
+
+  {
+    t: "Travel Mobile Application",
+    d: "Mobile travel application with user authentication and role-based access control. Includes account creation, login, user management, and separate User and Admin roles.",
+    c1: "#123047",
+    c2: "#081824",
+    link: "https://github.com/achourroua123-hash/projet_mobil_travel",
+    img: "images/travel-mobile-app.png"
   },
 
   {
@@ -1072,17 +1101,6 @@ const projects = [
     c2: "#081e18",
     link: "https://github.com/achourroua123-hash/myprojets",
     img: "images/office-hr-dashboard.png"
-  },
-
-  
-
-  {
-    t: "Travel Mobile Application",
-    d: "Mobile travel application with user authentication and role-based access control. Includes account creation, login, user management, and separate User and Admin roles.",
-    c1: "#123047",
-    c2: "#081824",
-    link: "https://github.com/achourroua123-hash/projet_mobil_travel",
-    img: "images/travel-mobile-app.png"
   }
 ];
   
@@ -1093,7 +1111,10 @@ const projects = [
     const thumb = p.img
       ? `<div class="project-thumb"><img src="${p.img}" alt="${p.t}"></div>`
       : `<div class="project-thumb" style="background:linear-gradient(135deg,${p.c1},${p.c2});">${p.t.split(' ').map(w=>w[0]).slice(0,2).join('')}</div>`;
-    const link = p.link ? `<a href="${p.link}" target="_blank" rel="noreferrer">View Project →</a>` : '';
+    const link = `
+  ${p.demo ? `<a href="${p.demo}" target="_blank" rel="noreferrer">Live Demo ↗</a>` : ''}
+  ${p.github ? `<a href="${p.github}" target="_blank" rel="noreferrer">GitHub ↗</a>` : ''}
+`;
     card.innerHTML = `
       ${thumb}
       <div class="pc-body">
@@ -1208,6 +1229,11 @@ const projects = [
     counters.forEach(c=>io2.observe(c));
   })();
 </script>
-
+<script src="lang.js"></script>
 </body>
+<<<<<<< HEAD
 </html>
+=======
+
+</html>
+>>>>>>> 3157ffc (ajout FR/EN et competences IA)
